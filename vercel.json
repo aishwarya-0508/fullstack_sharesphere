@@ -1,5 +1,5 @@
 {
-  "experimentalServices": {
+  "experimentalServices": { 
     "frontend": {
       "root": "frontend",
       "routePrefix": "/",
@@ -7,8 +7,8 @@
     },
     "backend": {
       "root": "backend",
-      "routePrefix": "/api"
-      "framework": "express"
+      "framework": "express",
+      "routePrefix": "/ /backend"
     }
   }
 }
